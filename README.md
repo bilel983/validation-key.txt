@@ -1,2 +1,2 @@
-# validation-key.txt
-Community Deals with Pi is a fun and simple marketplace where Pioneers can discover, share, and use Pi for real deals. It helps connect buyers and sellers in the Pi ecosystem and makes Pi more practical in daily life.
+
+e18af44a2bc93b48e2acbac145907e4b36d13ebd27795b075f7405fa4bcc2cdf827d427b64a4931e4ddbda3ef254b67266c33a6bbff1487b7af8b1dc74acaa97
